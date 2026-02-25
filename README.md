@@ -3,7 +3,7 @@ My portfolio, shows everything you need to know about me, my projects and experi
 # Features
 User-friendly web interface
 # Technologies used 
-html 
-css
+-html 
+-css
 # How to open 
  Download files , than double tap on the index.html file
